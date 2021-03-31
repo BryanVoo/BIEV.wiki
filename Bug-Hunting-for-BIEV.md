@@ -1,1 +1,3 @@
 # Bugs found will be listed here
+* when navigating from home.html to page1.html by clicking on the hyperlink that is set, the class to indicate an active link is set on the wrong hyperlink in page1.html. it is set on home.html instead of it on page1.html
+* only one other navigation page is working beside the home.html. the missing webpages titled "page2.html", "page3.html" and "page4.html" is not found in the current version of the website
